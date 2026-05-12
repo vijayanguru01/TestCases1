@@ -1,0 +1,5 @@
+writing test cases for an application FACEBOOK
+*  Login with right user name and password
+*  Click the logo ,checking whether it is working or not.
+*  Verifying by sending message to the anoher user.
+*  Verifying by login the application in more than one device.
